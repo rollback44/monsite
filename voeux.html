@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Envoyer mes vœux — monsite</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="snowflakes" aria-hidden="true" id="snowflakes"></div>
+
+  <main class="hero">
+    <div class="card">
+      <a href="index.html" class="back-link">← Retour à l'accueil</a>
+      <div class="badge">Vœux 2027</div>
+      <h1>Envoyer mes vœux</h1>
+      <p class="subtitle">
+        Écrivez un message chaleureux et envoyez-le directement à un ami via Gmail.
+      </p>
+
+      <form id="voeux-form" class="voeux-form">
+        <div class="form-group">
+          <label for="friend-email">Adresse e-mail de votre ami(e)</label>
+          <input
+            id="friend-email"
+            name="friendEmail"
+            type="email"
+            placeholder="ami@exemple.com"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="wish-text">Votre message de vœux</label>
+          <textarea
+            id="wish-text"
+            name="wishText"
+            rows="5"
+            placeholder="Je te souhaite une merveilleuse année 2027 remplie de joie et de réussite..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-full">
+          Envoyer les vœux via Gmail ✉️
+        </button>
+      </form>
+
+      <p id="form-status" class="wish-message" aria-live="polite"></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Propulsé par <strong>monsite</strong></p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
